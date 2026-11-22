@@ -3,43 +3,60 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Campus Companion Home - University of Lynchburg</title>
+    <title>Campus Companion Home - University of Lynchburg</title> <!-- Title for the page -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7" crossorigin="anonymous">
     <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
     <div class="app-shell">
+        <!-- Sidebar-->
+        <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
+            <button id="sidebar-toggle" type="button" class="btn btn-sm btn-light" aria-expanded="false">
+                &rarr; <span class="sidebar-label">Expand</span>
+            </button>
+            <nav class="sidebar-nav">
+                <!-- Link to University Website -->
+                <a href="https://www.lynchburg.edu" target="_blank" rel="noopener">
+                    <span aria-hidden="true">&#127979;</span>                       <!-- Unicode character for the university icon-->
+                    <span class="sidebar-label">Uni. Website</span>
+                </a>
+                <!-- Link to Local Weather -->
+                <a href="https://weather.com/weather/today/l/Lynchburg+VA" target="_blank" rel="noopener">
+                    <span aria-hidden="true">&#9925;</span>                         <!-- Unicode character for the weather icon-->
+                    <span class="sidebar-label">Local Weather</span>
+                </a>
+            </nav>
+        </aside>
         <div class="main-column">
+            <!-- The header with navigation links to other pages -->
             <header class="top-header">
-                <a href="index.html" class="brand-title">University of Lynchburg</a>
+                <a href="HomePage.html" class="brand-title">University of Lynchburg</a>
                 <div class="header-right">
                     <nav aria-label="Primary Navigation" class="header-links">
                         <a href="HomePage.html">Home</a>
                         <a href="AnnouncementsPage.html">Announcements</a>
-                        <a href="DinningPage.html">Dining</a>
-                        <a href="MapPage.html" class="active">Parking Map</a>
+                        <a href="DiningPage.html">Dining</a>
+                        <a href="MapPage.html">Campus Map</a>
                     </nav>
                 </div>
             </header>
-
-            <main class="content-area"> 
+            <!-- Main content area below the header/sidebar/footer -->
+            <main class="home-content-area">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
                     <div>
-                        <h1 id="Campus Companion" class="h2 mb-1">Campus Companion</h1>
-                        <p class="text-muted mb-0">The home page for links aroundthe Campus Companion app.</p>
+                        <h1 id="campus-companion" class="h2 mb-1">Campus Companion</h1>
+                        <p class="text-muted mb-0">The home page for links around the Campus Companion app.</p>
                     </div>
                 </div>
-
-
-
-
-
-
-
             </main>
+
+            <footer class="site-footer">
+                <span class="text-muted">Campus Life Super App &copy; 2026</span>
+            </footer>
         </div>
     </div>
-    <!-- Connect to your script file here -->
-    <script src="./js/homePage.js"></script>
+
+    <script src="./js/BasicStructure.js"></script>
+    <script src="./js/Home.js"></script>
 </body>
 </html>

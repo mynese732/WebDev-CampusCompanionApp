@@ -1,4 +1,76 @@
-/* Header sits at top of main-column, next to the sidebar */
+/* Full-height flex container placing the sidebar and main column side-by-side */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Collapsed sidebar default width */
+.sidebar {
+  width: 90px;
+  flex-shrink: 0;
+  background-color: #4a4343;
+  color: #ffffff;
+  padding: 1rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centers toggle button and links when collapsed */
+  gap: 1rem;
+  transition: width 0.25s ease, padding 0.25s ease;
+}
+
+/* Expanded sidebar width when BasicStructure.js toggles .expanded */
+.sidebar.expanded {
+  width: 220px;
+  padding: 1rem;
+  align-items: stretch; /* Lets links fill the wider sidebar */
+}
+
+/* Stack sidebar links vertically */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.sidebar-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  padding: 0.45rem 0.5rem;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centers icon when collapsed */
+  gap: 0.5rem;
+}
+
+/* Align icon + label to the left when sidebar is expanded */
+.sidebar.expanded .sidebar-nav a {
+  justify-content: flex-start;
+  padding: 0.45rem 0.75rem;
+}
+
+.sidebar-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Hide text labels while sidebar is collapsed */
+.sidebar:not(.expanded) .sidebar-label {
+  display: none;
+}
+
+/* Right-hand column holding the header, main content, and footer */
+.main-column {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+
+/* Top header sitting beside the sidebar */
 .top-header {
   display: flex;
   justify-content: space-between;
@@ -43,9 +115,17 @@
   font-weight: 600;
 }
 
-.local-time {
-  font-size: 0.9rem;
-  background-color: rgba(0, 0, 0, 0.25);
-  padding: 0.3rem 0.65rem;
-  border-radius: 4px;
+/* Main content area for HomePage (and shared content areas) */
+.home-content-area,
+.content-area {
+  flex: 1;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+}
+
+.site-footer {
+  background-color: #e9ecef;
+  text-align: center;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid #dee2e6;
 }
