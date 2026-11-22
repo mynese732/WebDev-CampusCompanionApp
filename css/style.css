@@ -1,0 +1,51 @@
+/* Header sits at top of main-column, next to the sidebar */
+.top-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.85rem 1.5rem;
+  background-color: #5c5353;
+  color: #ffffff;
+}
+
+.brand-title {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.header-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.header-links a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+
+.header-links a:hover,
+.header-links a.active {
+  background-color: rgba(255, 255, 255, 0.16);
+  font-weight: 600;
+}
+
+.local-time {
+  font-size: 0.9rem;
+  background-color: rgba(0, 0, 0, 0.25);
+  padding: 0.3rem 0.65rem;
+  border-radius: 4px;
+}
