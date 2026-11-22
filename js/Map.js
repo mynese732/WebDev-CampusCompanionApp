@@ -1,0 +1,1 @@
+// page specific behavior for MapPage.html goes here as map only features are added

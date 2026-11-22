@@ -119,8 +119,40 @@
 .home-content-area,
 .content-area {
   flex: 1;
+  padding: 2rem;
+  background-color: #dcdcdc;
+}
+
+/* Centered intro banner at the top of HomePage */
+.home-intro-box {
+  max-width: 560px;
+  background-color: #8f8a8a;
+  color: #111111;
+  padding: 1.25rem 1.75rem;
+  border-radius: 6px;
+}
+
+/* Large clickable page link cards */
+.home-nav-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 220px;
   padding: 1.5rem;
-  background-color: #f8f9fa;
+  background-color: #827c7c;
+  color: #111111;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.home-nav-card:hover,
+.home-nav-card:focus {
+  background-color: #6e6868;
+  color: #ffffff;
+  transform: translateY(-3px);
 }
 
 .site-footer {

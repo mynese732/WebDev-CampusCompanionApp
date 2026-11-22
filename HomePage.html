@@ -12,16 +12,26 @@
         <!-- Sidebar-->
         <aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">
             <button id="sidebar-toggle" type="button" class="btn btn-sm btn-light" aria-expanded="false">
-                &rarr; <span class="sidebar-label">Expand</span>
+                &rarr; <span class="sidebar-label">Expanded</span>
             </button>
             <nav class="sidebar-nav">
                 <!-- Link to University Website -->
                 <a href="https://www.lynchburg.edu" target="_blank" rel="noopener">
                     <span aria-hidden="true">&#127979;</span>                       <!-- Unicode character for the university icon-->
-                    <span class="sidebar-label">Uni. Website</span>
+                    <span class="sidebar-label">University Website</span>
+                </a>
+                <!-- Link to University Student Website -->
+                <a href="https://lyn-ss.colleague.elluciancloud.com/Student" target="_blank" rel="noopener">
+                    <span aria-hidden="true">&#127891;</span>                       <!-- Unicode character for the graduation hat icon-->
+                    <span class="sidebar-label">Student Website</span>
+                </a>
+                <!-- Link to University Course Website -->
+                <a href="https://moodle.lynchburg.edu/" target="_blank" rel="noopener">
+                    <span aria-hidden="true">&#128218;</span>                       <!-- Unicode character for the books icon-->
+                    <span class="sidebar-label">University Moodle</span>
                 </a>
                 <!-- Link to Local Weather -->
-                <a href="https://weather.com/weather/today/l/Lynchburg+VA" target="_blank" rel="noopener">
+                <a href="https://weather.com/us/virginia/city/lynchburg/today" target="_blank" rel="noopener">
                     <span aria-hidden="true">&#9925;</span>                         <!-- Unicode character for the weather icon-->
                     <span class="sidebar-label">Local Weather</span>
                 </a>
@@ -40,16 +50,43 @@
                     </nav>
                 </div>
             </header>
+
             <!-- Main content area below the header/sidebar/footer -->
             <main class="home-content-area">
-                <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
-                    <div>
-                        <h1 id="campus-companion" class="h2 mb-1">Campus Companion</h1>
-                        <p class="text-muted mb-0">The home page for links around the Campus Companion app.</p>
+                <!-- Top centered intro/description box -->
+                <section class="home-intro-box text-center mx-auto mb-5" aria-labelledby="campus-companion">
+                    <h1 id="campus-companion" class="h2 mb-2">Campus Companion</h1>
+                    <p class="mb-0">Your central hub for campus announcements, dining menus, and parking maps at the University of Lynchburg.</p>
+                </section>
+
+                <!-- Three equal-width page link cards -->
+                <section aria-label="Quick Page Links">
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4">
+                            <a href="AnnouncementsPage.html" class="home-nav-card">
+                                <h2 class="h4 mb-2">Announcements</h2>
+                                <p class="mb-0">View campus news, alerts, and upcoming student updates.</p>
+                            </a>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <a href="DiningPage.html" class="home-nav-card">
+                                <h2 class="h4 mb-2">Dining</h2>
+                                <p class="mb-0">Check daily menus, dining hours, and meal options.</p>
+                            </a>
+                        </div>
+
+                        <div class="col-12 col-md-4">
+                            <a href="MapPage.html" class="home-nav-card">
+                                <h2 class="h4 mb-2">Campus Map</h2>
+                                <p class="mb-0">Explore campus buildings, parking lots, and key locations.</p>
+                            </a>
+                        </div>
                     </div>
-                </div>
+                </section>
             </main>
 
+            <!-- footer -->
             <footer class="site-footer">
                 <span class="text-muted">Campus Life Super App &copy; 2026</span>
             </footer>
@@ -60,3 +97,11 @@
     <script src="./js/Home.js"></script>
 </body>
 </html>
+
+
+            
+
+            <footer class="site-footer">
+                <span class="text-muted">Campus Life Super App &copy; 2026</span>
+            </footer>
+        </div>

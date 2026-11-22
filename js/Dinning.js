@@ -1,0 +1,1 @@
+// page specific behavior for DiningPage.html goes here as dining only features are added
