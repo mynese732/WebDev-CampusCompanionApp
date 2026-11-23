@@ -23,12 +23,12 @@
                 <!-- Link to University Student Website -->
                 <a href="https://lyn-ss.colleague.elluciancloud.com/Student" target="_blank" rel="noopener">
                     <span aria-hidden="true">&#127891;</span>                       <!-- Unicode character for the graduation hat icon-->
-                    <span class="sidebar-label">Student Website</span>
+                    <span class="sidebar-label">myHive</span>
                 </a>
                 <!-- Link to University Course Website -->
                 <a href="https://moodle.lynchburg.edu/" target="_blank" rel="noopener">
                     <span aria-hidden="true">&#128218;</span>                       <!-- Unicode character for the books icon-->
-                    <span class="sidebar-label">University Moodle</span>
+                    <span class="sidebar-label">Lynchburg Moodle</span>
                 </a>
                 <!-- Link to Local Weather -->
                 <a href="https://weather.com/us/virginia/city/lynchburg/today" target="_blank" rel="noopener">
@@ -40,7 +40,8 @@
         <div class="main-column">
             <!-- The header with navigation links to other pages -->
             <header class="top-header">
-                <a href="HomePage.html" class="brand-title">University of Lynchburg</a>
+                <!-- University of Lynchburg logo next to Uni name -->
+                <a href="HomePage.html" class="brand-title"> <img src="./images/lynchburgLogo.png" alt="University of Lynchburg emblem" class="brand-logo"> University of Lynchburg </a>
                 <div class="header-right">
                     <nav aria-label="Primary Navigation" class="header-links">
                         <a href="HomePage.html">Home</a>
@@ -55,9 +56,14 @@
             <main class="content-area">
                 <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
                     <div>
-                        <h1 id="Campus Companion" class="h2 mb-1">Dining Hall Menu</h1>
-                        <p class="page-subtitle mb-0">Live upcoming menu items for the dining halls.</p>
+                        <h1 class="h2 mb-1">Dining Hall Menu</h1>
+                        <p class="page-subtitle mb-0"> Live upcoming menu items for the dining halls.</p>
                     </div>
+                </div>
+
+               <!-- the container for the dynamically loaded dining menu cards -->
+                <div id="menu-container" class="row g-4">
+                    <p class="page-subtitle">Loading live menu schedule...</p>
                 </div>
             </main>
 

@@ -1,10 +1,10 @@
-/* Full-height flex container placing the sidebar and main column side-by-side */
+/* full height flex container placing the sidebar and main column side by side */
 .app-shell {
   display: flex;
   min-height: 100vh;
 }
 
-/* Collapsed sidebar default width */
+/* collapsed sidebar default width */
 .sidebar {
   width: 90px;
   flex-shrink: 0;
@@ -14,19 +14,19 @@
   padding: 1rem 0.5rem;
   display: flex;
   flex-direction: column;
-  align-items: center; /* Centers toggle button and links when collapsed */
+  align-items: center; /* centers toggle button and links when collapsed */
   gap: 1rem;
   transition: width 0.25s ease, padding 0.25s ease;
 }
 
-/* Expanded sidebar width when BasicStructure.js toggles .expanded */
+/* expanded sidebar width when BasicStructure.js toggles .expanded */
 .sidebar.expanded {
   width: 220px;
   padding: 1rem;
-  align-items: stretch; /* Lets links fill the wider sidebar */
+  align-items: stretch; /* lets links fill the wider sidebar */
 }
 
-/* Stack sidebar links vertically */
+/* stack sidebar links vertically */
 .sidebar-nav {
   display: flex;
   flex-direction: column;
@@ -34,7 +34,7 @@
   width: 100%;
 }
 
-/* Sidebar button links with icons and labels */
+/* sidebar button links with icons and labels */
 .sidebar-nav a {
   color: #ffffff;
   font-weight: 700;
@@ -45,26 +45,27 @@
   background-color: rgba(255, 255, 255, 0.08);
   display: flex;
   align-items: center;
-  justify-content: center; /* Centers icon when collapsed */
+  justify-content: center; /* centers icon when collapsed */
   gap: 0.5rem;
 }
 
-/* Align icon + label to the left when sidebar is expanded */
+/* align icon + label to the left when sidebar is expanded */
 .sidebar.expanded .sidebar-nav a {
   justify-content: flex-start;
   padding: 0.45rem 0.75rem;
 }
 
+/* hover state for sidebar navigation links */
 .sidebar-nav a:hover {
   background-color: rgba(255, 255, 255, 0.18);
 }
 
-/* Hide text labels while sidebar is collapsed */
+/* hide text labels while sidebar is collapsed */
 .sidebar:not(.expanded) .sidebar-label {
   display: none;
 }
 
-/* Right-hand column holding the header, main content, and footer */
+/* right hand column holding the header, main content, and footer */
 .main-column {
   flex: 1;
   min-width: 0;
@@ -72,7 +73,7 @@
   flex-direction: column;
 }
 
-/* Top header sitting beside the sidebar */
+/* top header sitting beside the sidebar */
 .top-header {
   display: flex;
   justify-content: space-between;
@@ -85,6 +86,7 @@
   font-weight: 700;
 }
 
+/* base brand link styling before logo flex layout override */
 .brand-title {
   color: #ffffff;
   text-decoration: none;
@@ -92,6 +94,7 @@
   font-size: 1.2rem;
 }
 
+/* right side header container for primary navigation */
 .header-right {
   display: flex;
   align-items: center;
@@ -99,12 +102,14 @@
   gap: 1.25rem;
 }
 
+/* horizontal navigation link group in the header */
 .header-links {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
 }
 
+/* individual navigation links in the header */
 .header-links a {
   color: #ffffff;
   text-decoration: none;
@@ -113,12 +118,36 @@
   border-radius: 4px;
 }
 
+/* active and hover states for header navigation links */
 .header-links a:hover,
 .header-links a.active {
   background-color: rgba(255, 255, 255, 0.16);
   font-weight: 700;
 }
 
+/* keeps uni logo and name aligned cleanly */
+.brand-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+/* white backing and padding for the logo so the red emblem stands out on the red background */
+.brand-logo {
+  height: 36px;
+  width: 36px;
+  padding: 3px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* shared footer bar at the bottom of pages */
 .site-footer {
   background-color: #B50019;
   color: #ffffff;
@@ -127,7 +156,7 @@
   border-top: 1px solid #000000;
 }
 
-/* Main content area for HomePage (and shared content areas) */
+/* main content area for HomePage and shared page content */
 .content-area {
   flex: 1;
   padding: 2rem;
@@ -135,12 +164,12 @@
   color: #ffffff;
 }
 
-/* High-contrast subtitle text on dark backgrounds */
+/* high-contrast subtitle text on dark backgrounds */
 .page-subtitle {
   color: #f1f3f5;
 }
 
-/* Centered intro banner at the top of HomePage */
+/* centered intro banner at the top of HomePage */
 .home-intro-box {
   max-width: 560px;
   background-color: #4a4343;
@@ -149,7 +178,7 @@
   border-radius: 6px;
 }
 
-/* Large clickable page link cards */
+/* large clickable page link cards on HomePage */
 .home-nav-card {
   display: flex;
   flex-direction: column;
@@ -165,6 +194,7 @@
   transition: transform 0.2s ease, background-color 0.2s ease;
 }
 
+/* hover and focus states for home navigation cards */
 .home-nav-card:hover,
 .home-nav-card:focus {
   background-color: #6e6868;
@@ -172,16 +202,78 @@
   transform: translateY(-3px);
 }
 
-/* Styling for dining cards rendered by Dining.js */
-.dining-card {
+/* the date section header above side by side meals */
+.dining-day-heading {
+  color: #ffffff;
+  font-size: 1.35rem;
+  font-weight: 700;
+  border-bottom: 1px solid #4a4343;
+  padding-bottom: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+/* keeps meal cards top aligned so only one expands */
+.dining-meals-row {
+  align-items: flex-start;
+}
+
+/* expandable meal card container */
+.dining-meal-card {
   background-color: #4a4343;
   color: #ffffff;
   border-radius: 6px;
   padding: 1.25rem;
-  height: 100%;
 }
 
+/* button to expand/collapse a meal */
+.dining-meal-toggle {
+  background: transparent;
+  border: 0;
+  color: #ffffff;
+  padding: 0;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* hover and focus outline for meal toggle button */
+.dining-meal-toggle:hover,
+.dining-meal-toggle:focus {
+  color: #f1f3f5;
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* time range metadata beneath a meal title */
 .dining-card-meta {
   color: #e9ecef;
   font-size: 0.9rem;
+}
+
+/* expanded station and menu item styling */
+.dining-details {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* station heading inside expanded meal details */
+.dining-station-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  margin-top: 0.65rem;
+  margin-bottom: 0.25rem;
+}
+
+/* list styling for menu items under each station */
+.dining-station-list {
+  margin: 0;
+  padding-left: 1.15rem;
 }
