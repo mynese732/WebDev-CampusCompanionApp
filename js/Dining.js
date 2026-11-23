@@ -106,7 +106,15 @@ function buildMealCard(ev, root) {
   return col;
 }
 
-// Group events by date (up to MAX_DAYS) and render sections with title and menu items/stations
+// builds a local YYYY-MM-DD key so time zone shifts do not split a day
+function getLocalDayKey(dateObj) { 
+  const year = dateObj.getFullYear();
+  const month = String(dateObj.getMonth() + 1).padStart(2, "0");
+  const day = String(dateObj.getDate()).padStart(2, "0"); 
+  return `${year}-${month}-${day}`; 
+} 
+
+// group events by local date (up to MAX_DAYS) and render sections with title and menu items/stations
 function renderDays(root, events) {
   const map = new Map();
 
@@ -114,7 +122,7 @@ function renderDays(root, events) {
     const raw = ev.start?.dateTime || ev.start?.date;
     if (!raw) continue;
     const d = new Date(raw);
-    const key = d.toISOString().slice(0, 10);
+    const key = getLocalDayKey(d); // uses local date instead of UTC
 
     // Stop adding new days once MAX_DAYS is reached
     if (!map.has(key) && map.size >= MAX_DAYS) continue;
