@@ -8,8 +8,9 @@
 .sidebar {
   width: 90px;
   flex-shrink: 0;
-  background-color: #4a4343;
+  background-color: #343639;
   color: #ffffff;
+  font-weight: 700;
   padding: 1rem 0.5rem;
   display: flex;
   flex-direction: column;
@@ -33,8 +34,10 @@
   width: 100%;
 }
 
+/* Sidebar button links with icons and labels */
 .sidebar-nav a {
   color: #ffffff;
+  font-weight: 700;
   text-decoration: none;
   font-size: 0.9rem;
   padding: 0.45rem 0.5rem;
@@ -69,7 +72,6 @@
   flex-direction: column;
 }
 
-
 /* Top header sitting beside the sidebar */
 .top-header {
   display: flex;
@@ -78,8 +80,9 @@
   flex-wrap: wrap;
   gap: 1rem;
   padding: 0.85rem 1.5rem;
-  background-color: #5c5353;
+  background-color: #B50019;
   color: #ffffff;
+  font-weight: 700;
 }
 
 .brand-title {
@@ -105,6 +108,7 @@
 .header-links a {
   color: #ffffff;
   text-decoration: none;
+  font-weight: 700;
   padding: 0.25rem 0.5rem;
   border-radius: 4px;
 }
@@ -112,22 +116,35 @@
 .header-links a:hover,
 .header-links a.active {
   background-color: rgba(255, 255, 255, 0.16);
-  font-weight: 600;
+  font-weight: 700;
+}
+
+.site-footer {
+  background-color: #B50019;
+  color: #ffffff;
+  text-align: center;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid #000000;
 }
 
 /* Main content area for HomePage (and shared content areas) */
-.home-content-area,
 .content-area {
   flex: 1;
   padding: 2rem;
-  background-color: #dcdcdc;
+  background-color: #1F2023;
+  color: #ffffff;
+}
+
+/* High-contrast subtitle text on dark backgrounds */
+.page-subtitle {
+  color: #f1f3f5;
 }
 
 /* Centered intro banner at the top of HomePage */
 .home-intro-box {
   max-width: 560px;
-  background-color: #8f8a8a;
-  color: #111111;
+  background-color: #4a4343;
+  color: #ffffff;
   padding: 1.25rem 1.75rem;
   border-radius: 6px;
 }
@@ -141,8 +158,8 @@
   text-align: center;
   min-height: 220px;
   padding: 1.5rem;
-  background-color: #827c7c;
-  color: #111111;
+  background-color: #4a4343;
+  color: #ffffff;
   text-decoration: none;
   border-radius: 6px;
   transition: transform 0.2s ease, background-color 0.2s ease;
@@ -155,9 +172,16 @@
   transform: translateY(-3px);
 }
 
-.site-footer {
-  background-color: #e9ecef;
-  text-align: center;
-  padding: 0.85rem 1rem;
-  border-top: 1px solid #dee2e6;
+/* Styling for dining cards rendered by Dining.js */
+.dining-card {
+  background-color: #4a4343;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 1.25rem;
+  height: 100%;
+}
+
+.dining-card-meta {
+  color: #e9ecef;
+  font-size: 0.9rem;
 }
