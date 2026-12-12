@@ -89,6 +89,10 @@ function initSidebarToggle() {
 
     // keep button accessibility state in sync with sidebar open state
     sidebarToggle.setAttribute("aria-expanded", String(isExpanded));
+
+    // preventing background scroll when full-screen mobile sidebar is open
+    const isMobile = window.matchMedia("(max-width: 600px)").matches;
+    document.body.style.overflow = isExpanded && isMobile ? "hidden" : "";
   });
 }
 

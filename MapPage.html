@@ -23,6 +23,37 @@
                         <p class="page-subtitle mb-0">An interactive map of the University of Lynchburg's campus and parking areas.</p>
                     </div>
                 </div>
+                <!-- map on left and map key on right; stacks and centers on smaller screens -->
+                <div class="map-layout">
+                    <section id="campus-map-panel" class="map-panel" aria-label="Campus Map">
+                        <div class="d-flex justify-content-end mb-2">
+                            <button id="map-view-toggle" type="button" class="btn btn-sm btn-dark" aria-pressed="false">
+                                Show Static Map Capture
+                            </button>
+                        </div>
+
+                        <div class="map-frame-wrap">
+                            <iframe
+                                id="campus-map-iframe"
+                                class="campus-map-iframe"
+                                src="https://www.google.com/maps/d/embed?mid=1JTbOtF9RNQ62LC2R4HhFHp-mXSRntwU&ehbc=2E312F"
+                                title="University of Lynchburg Interactive Campus Map"
+                                loading="lazy"
+                                allowfullscreen>
+                            </iframe>
+                            <img
+                                id="campus-map-fallback"
+                                class="campus-map-fallback d-none"
+                                src="./images/mapCapture.png"
+                                alt="Static capture of the University of Lynchburg campus and parking map">
+                        </div>
+                    </section>
+
+                    <aside id="map-key-panel" class="map-key-panel" aria-label="Map Key">
+                        <h2 class="h5 map-key-title">Map Key</h2>
+                        <ul id="map-key-list" class="map-key-list"></ul>
+                    </aside>
+                </div>
             </main>
 
             <!-- footer -->

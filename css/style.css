@@ -292,3 +292,157 @@
 }
 
 /*--------- map page ---------*/
+
+/* side-by-side map (left) and key (right) layout on desktop */
+.map-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+/* flexible map container on the left */
+.map-panel {
+  flex: 1 1 auto;
+  min-width: 0;
+  background-color: #4a4343;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+/* responsive wrapper for live map iframe and static fallback image */
+.map-frame-wrap {
+  position: relative;
+  width: 100%;
+  min-height: 480px;
+  border-radius: 4px;
+  overflow: hidden;
+  background-color: #2b2d30;
+}
+
+/* full-width embedded google my map frame */
+.campus-map-iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 480px;
+  border: 0;
+  display: block;
+}
+
+/* static map capture image shown when offline or toggled */
+.campus-map-fallback {
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  background-color: #2b2d30;
+  display: block;
+}
+
+/* right-hand map key sidebar card */
+.map-key-panel {
+  width: 290px;
+  flex-shrink: 0;
+  background-color: #4a4343;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 1.25rem;
+}
+
+/* map key heading */
+.map-key-title {
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  font-weight: 700;
+}
+
+/* vertical list of map legend items */
+.map-key-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* individual row inside the map key */
+.map-key-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+/* color swatch indicator for each map category */
+.map-key-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* text stack for legend title and description */
+.map-key-text {
+  display: flex;
+  flex-direction: column;
+}
+
+/* map key item title */
+.map-key-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* map key item description */
+.map-key-desc {
+  font-size: 0.85rem;
+  color: #e9ecef;
+}
+
+/* stack vertically, center the map, and place the key below on smaller screens */
+@media (max-width: 900px) {
+  .map-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .map-panel {
+    width: 100%;
+    max-width: 680px;
+  }
+
+  .map-key-panel {
+    width: 100%;
+    max-width: 680px;
+  }
+}
+
+/* a slimmer collapsed sidebar and full-screen expanded overlay on phones */
+@media (max-width: 600px) {
+  .sidebar {
+    width: 52px;
+    padding: 0.75rem 0.3rem;
+  }
+
+  .sidebar-nav a {
+    padding: 0.45rem 0.35rem;
+    font-size: 0.85rem;
+  }
+
+  .sidebar.expanded {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    padding: 1.25rem;
+    z-index: 1050;
+    overflow-y: auto;
+  }
+
+  .sidebar.expanded .sidebar-nav a {
+    font-size: 1.05rem;
+    padding: 0.75rem 1rem;
+  }
+}
