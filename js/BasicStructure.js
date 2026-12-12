@@ -8,27 +8,27 @@ function renderSharedLayout() {
   if (sidebarHost) {
     sidebarHost.innerHTML =
       `<aside id="sidebar" class="sidebar" aria-label="Sidebar Navigation">` +
-      `<button id="sidebar-toggle" type="button" class="btn btn-medium btn-dark sidebar-menu-btn" aria-expanded="false" aria-label="Toggle Sidebar">` +
-      `<span aria-hidden="true">&#9776;</span>` +
-      `</button>` +
-      `<nav class="sidebar-nav">` +
-      `<a href="https://www.lynchburg.edu" target="_blank" rel="noopener">` +
-      `<span aria-hidden="true">&#127979;</span>` +
-      `<span class="sidebar-label">University Website</span>` +
-      `</a>` +
-      `<a href="https://lyn-ss.colleague.elluciancloud.com/Student" target="_blank" rel="noopener">` +
-      `<span aria-hidden="true">&#127891;</span>` +
-      `<span class="sidebar-label">myHive</span>` +
-      `</a>` +
-      `<a href="https://moodle.lynchburg.edu/" target="_blank" rel="noopener">` +
-      `<span aria-hidden="true">&#128218;</span>` +
-      `<span class="sidebar-label">Lynchburg Moodle</span>` +
-      `</a>` +
-      `<a href="https://weather.com/us/virginia/city/lynchburg/today" target="_blank" rel="noopener">` +
-      `<span aria-hidden="true">&#9925;</span>` +
-      `<span class="sidebar-label">Local Weather</span>` +
-      `</a>` +
-      `</nav>` +
+        `<button id="sidebar-toggle" type="button" class="btn btn-medium btn-dark sidebar-menu-btn" aria-expanded="false" aria-label="Toggle Sidebar">` +
+            `<span aria-hidden="true">&#9776;</span>` +
+        `</button>` +
+        `<nav class="sidebar-nav">` +
+            `<a href="https://www.lynchburg.edu" target="_blank" rel="noopener">` +
+                `<span aria-hidden="true">&#127979;</span>` +
+                `<span class="sidebar-label">University Website</span>` +
+            `</a>` +
+                `<a href="https://lyn-ss.colleague.elluciancloud.com/Student" target="_blank" rel="noopener">` +
+                `<span aria-hidden="true">&#127891;</span>` +
+                `<span class="sidebar-label">myHive</span>` +
+            `</a>` +
+            `<a href="https://moodle.lynchburg.edu/" target="_blank" rel="noopener">` +
+                `<span aria-hidden="true">&#128218;</span>` +
+                `<span class="sidebar-label">Lynchburg Moodle</span>` +
+            `</a>` +
+                `<a href="https://weather.com/us/virginia/city/lynchburg/today" target="_blank" rel="noopener">` +
+                `<span aria-hidden="true">&#9925;</span>` +
+                `<span class="sidebar-label">Local Weather</span>` +
+            `</a>` +
+        `</nav>` +
       `</aside>`;
   }
 
@@ -36,18 +36,17 @@ function renderSharedLayout() {
   if (headerHost) {
     headerHost.innerHTML =
       `<header class="top-header">` +
-      `<a href="HomePage_2.html" class="brand-title">` +
-      `<img src="./images/lynchburgLogo.png" alt="University of Lynchburg emblem" class="brand-logo">` +
-      ` University of Lynchburg ` +
-      `</a>` +
-      `<div class="header-right">` +
-      `<nav aria-label="Primary Navigation" class="header-links">` +
-      `<a href="HomePage_2.html">Home</a>` +
-      `<a href="AnnouncementsPage_2.html">Announcements</a>` +
-      `<a href="DiningPage_2.html">Dining</a>` +
-      `<a href="MapPage_2.html">Campus Map</a>` +
-      `</nav>` +
-      `</div>` +
+        `<a href="HomePage.html" class="brand-title">` +
+            `<img src="./images/lynchburgLogo.png" alt="University of Lynchburg emblem" class="brand-logo">` +
+            ` University of Lynchburg ` +
+        `</a>` +
+        `<div class="header-right">` +
+            `<nav aria-label="Primary Navigation" class="header-links">` +
+                `<a href="HomePage.html">Home</a>` +
+                `<a href="DiningPage.html">Dining</a>` +
+                `<a href="MapPage.html">Campus Map</a>` +
+            `</nav>` +
+        `</div>` +
       `</header>`;
   }
 
@@ -55,7 +54,7 @@ function renderSharedLayout() {
   if (footerHost) {
     footerHost.innerHTML =
       `<footer class="site-footer">` +
-      `<span>Campus Life Super App &copy; 2026</span>` +
+        `<span>Campus Life Super App &copy; 2026</span>` +
       `</footer>`;
   }
 }
@@ -63,7 +62,7 @@ function renderSharedLayout() {
 // highlights active header link for the current HTML file
 function setActiveNavLink() {
   const currentPage =
-    window.location.pathname.split("/").pop() || "HomePage_2.html";
+    window.location.pathname.split("/").pop() || "HomePage.html";
 
   document.querySelectorAll(".header-links a").forEach((link) => {
     const isCurrent = link.getAttribute("href") === currentPage;

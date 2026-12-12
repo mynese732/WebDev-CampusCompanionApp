@@ -1,1 +1,0 @@
-// page specific behavior for AnnouncementsPage.html goes here as announcements only features are added
