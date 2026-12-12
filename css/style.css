@@ -65,6 +65,19 @@
   display: none;
 }
 
+/* stretching the sidebar wrapper to full shell height */
+#sidebar-container {
+  display: flex;
+  align-self: stretch;
+  flex-shrink: 0;
+}
+
+/* fill full height of sidebar container */
+#sidebar-container .sidebar {
+  height: 100%;
+  min-height: 100vh;
+}
+
 /* right hand column holding the header, main content, and footer */
 .main-column {
   flex: 1;

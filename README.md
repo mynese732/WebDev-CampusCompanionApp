@@ -12,5 +12,6 @@ Setup and deployment instructions
 Feature list and how to use them
 
 
-Future improvements or stretch goals
+Potential Future improvements
+
 
