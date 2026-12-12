@@ -19,7 +19,7 @@ const STATION_REGEX = new RegExp(
 function parseMenu(raw) {
   const clean = (raw || "").replace(/\s+/g, " ").trim();
   if (!clean) {
-    return [{ station: "Menu", text: "See location." }];
+    return [{ station: "Menu", text: "Menu Not Planned Yet." }];
   }
 
   const blocks = [];

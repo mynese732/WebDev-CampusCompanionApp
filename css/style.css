@@ -1,7 +1,16 @@
-/* full height flex container placing the sidebar and main column side by side */
+/*--------- app shell & sidebar ---------*/
+
+/* the full height flex container placing the sidebar and main column side by side */
 .app-shell {
   display: flex;
   min-height: 100vh;
+}
+
+/* stretch sidebar wrapper to full shell height */
+#sidebar-container {
+  display: flex;
+  align-self: stretch;
+  flex-shrink: 0;
 }
 
 /* collapsed sidebar default width */
@@ -17,6 +26,12 @@
   align-items: center; /* centers toggle button and links when collapsed */
   gap: 1rem;
   transition: width 0.25s ease, padding 0.25s ease;
+}
+
+/* fill full height of sidebar container */
+#sidebar-container .sidebar {
+  height: 100%;
+  min-height: 100vh;
 }
 
 /* expanded sidebar width when BasicStructure.js toggles .expanded */
@@ -49,7 +64,7 @@
   gap: 0.5rem;
 }
 
-/* align icon + label to the left when sidebar is expanded */
+/* align icon and label to the left when sidebar is expanded */
 .sidebar.expanded .sidebar-nav a {
   justify-content: flex-start;
   padding: 0.45rem 0.75rem;
@@ -60,25 +75,14 @@
   background-color: rgba(255, 255, 255, 0.18);
 }
 
-/* hide text labels while sidebar is collapsed */
+/* hiding the text labels while sidebar is collapsed */
 .sidebar:not(.expanded) .sidebar-label {
   display: none;
 }
 
-/* stretching the sidebar wrapper to full shell height */
-#sidebar-container {
-  display: flex;
-  align-self: stretch;
-  flex-shrink: 0;
-}
+/*--------- main column, header & footer ---------*/
 
-/* fill full height of sidebar container */
-#sidebar-container .sidebar {
-  height: 100%;
-  min-height: 100vh;
-}
-
-/* right hand column holding the header, main content, and footer */
+/* column holding the header, main content, and footer */
 .main-column {
   flex: 1;
   min-width: 0;
@@ -86,7 +90,7 @@
   flex-direction: column;
 }
 
-/* top header sitting beside the sidebar */
+/* the top header sitting beside the sidebar */
 .top-header {
   display: flex;
   justify-content: space-between;
@@ -99,12 +103,26 @@
   font-weight: 700;
 }
 
-/* base brand link styling before logo flex layout override */
+/* keeping university logo and name aligned cleanly */
 .brand-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
   color: #ffffff;
   text-decoration: none;
   font-weight: 700;
   font-size: 1.2rem;
+}
+
+/* white backing and padding for the logo so the emblem stands out */
+.brand-logo {
+  height: 36px;
+  width: 36px;
+  padding: 3px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  object-fit: contain;
+  flex-shrink: 0;
 }
 
 /* right side header container for primary navigation */
@@ -138,28 +156,6 @@
   font-weight: 700;
 }
 
-/* keeps uni logo and name aligned cleanly */
-.brand-title {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 1.2rem;
-}
-
-/* white backing and padding for the logo so the red emblem stands out on the red background */
-.brand-logo {
-  height: 36px;
-  width: 36px;
-  padding: 3px;
-  background-color: #ffffff;
-  border-radius: 50%;
-  object-fit: contain;
-  flex-shrink: 0;
-}
-
 /* shared footer bar at the bottom of pages */
 .site-footer {
   background-color: #B50019;
@@ -169,7 +165,9 @@
   border-top: 1px solid #000000;
 }
 
-/* main content area for HomePage and shared page content */
+/*--------- shared content & home page ---------*/
+
+/* main content area for HomePage_2 and shared page content */
 .content-area {
   flex: 1;
   padding: 2rem;
@@ -182,7 +180,7 @@
   color: #f1f3f5;
 }
 
-/* centered intro banner at the top of HomePage */
+/* centered intro banner at the top of HomePage_2 */
 .home-intro-box {
   max-width: 560px;
   background-color: #4a4343;
@@ -191,7 +189,7 @@
   border-radius: 6px;
 }
 
-/* large clickable page link cards on HomePage */
+/* large clickable page link cards on HomePage_2 */
 .home-nav-card {
   display: flex;
   flex-direction: column;
@@ -215,7 +213,9 @@
   transform: translateY(-3px);
 }
 
-/* the date section header above side by side meals */
+/*--------- dining page ---------*/
+
+/* date section header above side by side meals */
 .dining-day-heading {
   color: #ffffff;
   font-size: 1.35rem;
@@ -238,7 +238,7 @@
   padding: 1.25rem;
 }
 
-/* button to expand/collapse a meal */
+/* button to expand or collapse a meal */
 .dining-meal-toggle {
   background: transparent;
   border: 0;
@@ -290,3 +290,5 @@
   margin: 0;
   padding-left: 1.15rem;
 }
+
+/*--------- map page ---------*/
