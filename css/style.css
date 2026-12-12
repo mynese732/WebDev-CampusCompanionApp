@@ -215,6 +215,30 @@
 
 /*--------- dining page ---------*/
 
+/* button-style links matching dining cards */
+.dining-link-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #4a4343;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* hover and focus states for dining location links */
+.dining-link-btn:hover,
+.dining-link-btn:focus {
+  background-color: #B50019;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
 /* date section header above side by side meals */
 .dining-day-heading {
   color: #ffffff;
